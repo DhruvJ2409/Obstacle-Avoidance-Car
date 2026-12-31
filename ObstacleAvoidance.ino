@@ -91,8 +91,8 @@ int srvoMechanics() {
   backward();
   delay(370);
   stop();
-  myservo.write(5);
-  delay(300);
+  myservo.write(5);         // Servo should be mounted facing forward (the sticker side in front)
+  delay(300);               // 5° = left, 175° = right 
   int left_distance = uSensor();
   myservo.write(175);
   delay(400);
